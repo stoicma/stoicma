@@ -30,6 +30,7 @@ For the last few years I worked at the crypto x AI intersection: Head of AI at O
 
 ### Connect
 - [stokic.ai](https://stokic.ai)
+- [marko@stokic.ai](mailto:marko@stokic.ai)
 - X: [@markowifk](https://x.com/markowifk)
 - LinkedIn: [/in/markostokic](https://linkedin.com/in/markostokic)
 
